@@ -1,0 +1,25 @@
+name: Ошибка в GemmaASM
+description: Воспроизводимая ошибка сборки, загрузки модели или работы консоли
+body:
+  - type: markdown
+    attributes:
+      value: "Используйте вымышленные входные данные. Для уязвимостей выберите [закрытую форму](https://github.com/omazda/AssemblerLLM/security/advisories/new)."
+  - type: input
+    id: environment
+    attributes:
+      label: Версия GemmaASM, Windows и модель CPU
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести ошибку
+      description: Укажите команду и короткий пример без личных путей и истории переписки.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что вы ожидали и что произошло
+    validations:
+      required: true
