@@ -73,7 +73,7 @@ function Get-PublicSources {
         if ($item.Length -gt 4MB) { throw "Oversize source file: $name" }
         $text = [IO.File]::ReadAllText($path, $utf8)
         # Fail closed on local paths, private planning links and embedded secrets.
-        if ($text.Contains([char]0) -or $text -match '(?i)[a-z]:[\\/]+Users[\\/]|chatgpt\.com/space/' -or
+        if ($text.Contains([char]0) -or $text -match '(?i)[a-z]:[\\/]+Users[\\/]|https?://[^/ ]+/(?:space/page_|c/[0-9a-f]{8}-)' -or
             $text -match '-----BEGIN (?:[A-Z]+ )?PRIVATE KEY-----|(?:github_pat_|gh[pousr]_)[a-zA-Z0-9_]{30,}') {
             throw "Review potentially private content before packaging: $name"
         }

@@ -30,4 +30,6 @@ python -B .\reference\check_kernels.py
 
 ## Проверка сборки
 
-GitHub Actions собирает программу на Windows и сверяет хеши EXE до и после упаковки. Для основной ветки отдельное задание формирует [подтверждение происхождения архивов](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations). Действия закреплены за полными SHA коммитов по [рекомендациям GitHub](https://docs.github.com/en/actions/reference/security/secure-use). [Dependabot](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/auto-update-actions) проверяет обновления каждую неделю.
+В [процессе GitHub Actions](https://github.com/omazda/AssemblerLLM/blob/main/.github/workflows/ci.yml) предусмотрены сборка на Windows и сверка хешей EXE до и после упаковки. После успешной сборки основной ветки отдельное задание формирует [подтверждение происхождения архивов](https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations). Для локального выпуска v1.0.0 используйте [проверку по SHA-256](SECURITY.md).
+
+Действия закреплены за полными SHA коммитов по [рекомендациям GitHub](https://docs.github.com/en/actions/reference/security/secure-use). [Dependabot](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/auto-update-actions) проверяет обновления каждую неделю.

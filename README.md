@@ -1,11 +1,11 @@
 # GemmaASM
 
-[![Windows x64](https://github.com/omazda/AssemblerLLM/actions/workflows/ci.yml/badge.svg)](https://github.com/omazda/AssemblerLLM/actions/workflows/ci.yml)
 [![GitHub Release](https://img.shields.io/github/v/release/omazda/AssemblerLLM?label=Windows%20x64)](https://github.com/omazda/AssemblerLLM/releases/latest)
+[![MASM x64](https://img.shields.io/badge/MASM-x86--64-164677)](https://github.com/omazda/AssemblerLLM/tree/main/src)
 
 **Локальный консольный чат с Gemma 3 1B IT для Windows x64.** Загрузчик весов, токенизатор, 26 слоёв трансформера, выбор токена и управление историей написаны на ассемблере MASM x64. Программа работает на CPU. Для разговора достаточно `gemma.exe` и трёх файлов модели. Python, GPU и подключение к сети во время чата не требуются.
 
-[Скачать для Windows](https://github.com/omazda/AssemblerLLM/releases/latest) · [Проверить файлы](docs/release.md) · [Собрать из исходников](#сборка-и-тесты) · [Что изменилось](CHANGELOG.md)
+[Скачать для Windows](https://github.com/omazda/AssemblerLLM/releases/latest) · [Проверить архивы](SECURITY.md#проверка-выпуска-100) · [Собрать из исходников](#сборка-и-тесты) · [Статус CI](https://github.com/omazda/AssemblerLLM/actions/workflows/ci.yml) · [Что изменилось](CHANGELOG.md)
 
 ## Первый запуск
 
